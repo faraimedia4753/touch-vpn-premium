@@ -62,3 +62,4 @@ Turn on the kill switch before your first connection and never turn it off. It i
 Touch VPN Premium is a product of the Touch VPN team. Product names and trademarks belong to their respective owners. This interview reflects one user's experience and is not an official statement from the vendor.
 
 <!-- m:c7e9d704f2 -->
+
